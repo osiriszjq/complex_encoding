@@ -18,15 +18,15 @@ This is the official implementation of the paper "Trading Positional Complexity 
 ## Google Colab
 [![Explore Siren in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/osiriszjq/complex_encoding/blob/main/complex_encoding.ipynb)<br>
 If you want to try out our new complex encoding, we have written a [Colab](https://colab.research.google.com/github/osiriszjq/complex_encoding/blob/main/complex_encoding.ipynb) with the following experiments:
-* simple encoding for 2D image reconstuction with separable coordinates
-* complex encoding for 2D image reconstuction with separable coordinates
-* colsed form solution of complex encoding for 2D image reconstuction with separable coordinates.
-* simple encoding for 3D video reconstuction with non-separable coordinates
-* complex encoding for 3D video reconstuction with non-separable coordinates
+* simple encoding for 2D image reconstruction with separable coordinates
+* complex encoding for 2D image reconstruction with separable coordinates
+* closed-form solution of complex encoding for 2D image reconstruction with separable coordinates.
+* simple encoding for 3D video reconstruction with non-separable coordinates
+* complex encoding for 3D video reconstruction with non-separable coordinates
 
 
 ## Dataset
-The Dataset used to reproduced can be found in [Google Drive](https://drive.google.com/drive/folders/1yLVG1WT5i9PxchNqAb84nJdHuLlNPCj4?usp=sharing). The image data is from [Random Fourier Frequency](https://github.com/tancik/fourier-feature-networks) and the video data is from [Youtube](https://research.google.com/youtube-bb/).
+The datasets used in the experiments can be found in [Google Drive](https://drive.google.com/drive/folders/1yLVG1WT5i9PxchNqAb84nJdHuLlNPCj4?usp=sharing). The image data is from [Random Fourier Frequency](https://github.com/tancik/fourier-feature-networks) and the video data is from [YouTube](https://research.google.com/youtube-bb/).
 
 
 ## Citation
@@ -34,7 +34,10 @@ The Dataset used to reproduced can be found in [Google Drive](https://drive.goog
 @inproceedings{zheng2022trading,
     title={Trading Positional Complexity vs Deepness in Coordinate Networks},
     author={Zheng, Jianqiao and Ramasinghe, Sameera and Li, Xueqian and Lucey, Simon},
-    booktitle={Proceedings of the European Conference on Computer Vision (ECCV)},
+    booktitle={Computer Vision -- ECCV 2022},
+    pages={144--160},
+    publisher={Springer},
+    volume={13687},
     year={2022}
 }
 ```
